@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>George Malwany | Civil Engineer</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: "#0a192f",
+                        navyLight: "#112240",
+                        slate: "#8892b0",
+                        slateDark: "#495670",
+                        accent: "#f97316", // Subtle Orange
+                    },
+                    fontFamily: {
+                        sans: ["Inter", "sans-serif"],
+                        heading: ["Poppins", "sans-serif"],
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <style>
+        body { background-color: #ffffff; color: #334155; }
+        .bg-navy-main { background-color: #0a192f; }
+        .text-navy-main { color: #0a192f; }
+        .progress-bar { transition: width 1.5s ease-in-out; }
+    </style>
+</head>
+<body class="antialiased text-slateDark relative font-sans">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-md shadow-sm border-b border-gray-100 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex items-center">
+                    <span class="text-2xl font-bold font-heading text-navy-main tracking-tight">Civ George<span class="text-accent">.</span></span>
+                </div>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#hero" class="text-sm font-medium text-slateDark hover:text-accent transition-colors">Home</a>
+                    <a href="#about" class="text-sm font-medium text-slateDark hover:text-accent transition-colors">About</a>
+                    <a href="#experience" class="text-sm font-medium text-slateDark hover:text-accent transition-colors">Experience</a>
+                    <a href="#education" class="text-sm font-medium text-slateDark hover:text-accent transition-colors">Education</a>
+                    <a href="#skills" class="text-sm font-medium text-slateDark hover:text-accent transition-colors">Skills</a>
+                    <a href="#contact" class="px-5 py-2.5 rounded-md bg-accent text-white font-medium hover:bg-orange-600 transition-colors shadow-lg shadow-orange-500/30">Contact Me</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-slateDark hover:text-accent focus:outline-none p-2">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Panel -->
+        <div id="mobile-menu" class="md:hidden hidden bg-white border-t border-gray-100 absolute w-full shadow-lg">
+            <div class="px-4 pt-2 pb-6 space-y-1 flex flex-col">
+                <a href="#hero" class="block px-3 py-3 text-base font-medium text-slateDark hover:text-accent hover:bg-slate-50 rounded-md">Home</a>
+                <a href="#about" class="block px-3 py-3 text-base font-medium text-slateDark hover:text-accent hover:bg-slate-50 rounded-md">About</a>
+                <a href="#experience" class="block px-3 py-3 text-base font-medium text-slateDark hover:text-accent hover:bg-slate-50 rounded-md">Experience</a>
+                <a href="#education" class="block px-3 py-3 text-base font-medium text-slateDark hover:text-accent hover:bg-slate-50 rounded-md">Education</a>
+                <a href="#skills" class="block px-3 py-3 text-base font-medium text-slateDark hover:text-accent hover:bg-slate-50 rounded-md">Skills</a>
+                <a href="#contact" class="block mt-4 px-3 py-3 text-center text-base font-medium bg-accent text-white rounded-md shadow-md">Contact Me</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="pt-32 pb-20 md:pt-40 md:pb-28 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col-reverse md:flex-row items-center gap-12 min-h-screen">
+        <div class="w-full md:w-1/2 flex flex-col items-center md:items-start text-center md:text-left" data-aos="fade-up" data-aos-duration="1000">
+            <p class="text-accent font-medium tracking-wide mb-3 uppercase text-sm">Civil Engineer | Structural Design & Site Management</p>
+            <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold font-heading text-navy-main leading-tight mb-6">
+                George Malwany
+            </h1>
+            <p class="text-slateDark text-base md:text-lg mb-8 max-w-lg leading-relaxed">
+                A recent Civil Engineering graduate (2022) with a very good grade from The Higher Institute of El Shorouk. Passionate about structural design, site execution, and project management in dynamic construction environments.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 w-full justify-center md:justify-start">
+                <a href="https://drive.google.com/file/d/1MYjfPd8fnamEX0QLun3_nBn3OIShySc4/view?usp=drive_link" class="inline-flex justify-center items-center px-6 py-3 border border-transparent text-base font-medium rounded-md text-white bg-navy-main hover:bg-navyLight transition-colors shadow-lg">
+                    View My Resume
+                </a>
+                <a href="#contact" class="inline-flex justify-center items-center px-6 py-3 border-2 border-navy-main text-base font-medium rounded-md text-navy-main hover:bg-slate-50 transition-colors">
+                    Contact Me
+                </a>
+            </div>
+            <div class="mt-8 flex gap-4 text-slate">
+                <a href="https://www.linkedin.com/in/george-malwany-b7b233232/" target="_blank" class="hover:text-accent transition-colors text-xl"><i class="fab fa-linkedin"></i></a>
+                <a href="mailto:geoarsany19@gmail.com" class="hover:text-accent transition-colors text-xl"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+        <div class="w-full md:w-1/2 relative" data-aos="fade-left" data-aos-duration="1000">
+            <!-- Simulated image using placeholder. For production, replace src with the real portrait -->
+            <div class="relative rounded-2xl overflow-hidden shadow-2xl aspect-[4/5] max-w-md mx-auto group">
+                <div class="absolute inset-0 bg-navy-main/10 group-hover:bg-transparent transition-all z-10 duration-500"></div>
+                <img src="./assets/1777323538088.png" alt="George Malwany - Civil Engineer" class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700">
+            </div>
+            <!-- Decorative Elements -->
+            <div class="absolute -bottom-6 -left-6 w-32 h-32 bg-accent/10 rounded-full blur-2xl -z-10"></div>
+            <div class="absolute -top-6 -right-6 w-32 h-32 bg-navy-main/10 rounded-full blur-2xl -z-10"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center md:text-left mb-12" data-aos="fade-up">
+                <h2 class="text-3xl font-bold font-heading text-navy-main mb-4 relative inline-block">
+                    About Me
+                    <span class="absolute bottom-0 left-0 w-1/2 h-1 bg-accent rounded"></span>
+                </h2>
+            </div>
+            <div class="bg-white rounded-2xl p-8 md:p-12 shadow-sm border border-slate-100" data-aos="fade-up" data-aos-delay="100">
+                <div class="flex gap-4 mb-6">
+                    <div class="w-12 h-12 rounded-full bg-accent/10 flex items-center justify-center text-accent shrink-0">
+                        <i class="fas fa-bullseye text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold font-heading text-navy-main mb-2">Objective</h3>
+                        <p class="text-slateDark leading-relaxed">
+                            To leverage my academic foundation and hands-on site experience in civil engineering to contribute effectively to high-scale structural design and construction projects. I am driven by a strong engineering mindset, focused on delivering quality, structural integrity, and efficient project execution. I aim to continuously grow and embrace challenging environments that demand both technical precision and dynamic problem-solving.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl font-bold font-heading text-navy-main mb-4 relative inline-block">
+                    Professional Experience
+                    <span class="absolute bottom-0 left-1/2 -translate-x-1/2 w-1/2 h-1 bg-accent rounded"></span>
+                </h2>
+            </div>
+            
+            <div class="max-w-4xl mx-auto">
+                <!-- Timeline Item -->
+                <div class="relative pl-8 md:pl-0" data-aos="fade-up">
+                    <div class="md:hidden absolute left-0 top-0 bottom-0 w-0.5 bg-slate-200"></div>
+                    <div class="md:flex items-center justify-between mb-8 group">
+                        <!-- Desktop Timeline Line -->
+                        <div class="hidden md:block absolute left-1/2 top-0 bottom-0 w-0.5 bg-slate-200 -translate-x-1/2 group-hover:bg-accent/30 transition-colors"></div>
+                        
+                        <div class="md:w-5/12 text-left md:text-right pr-0 md:pr-8 mb-4 md:mb-0 relative">
+                            <!-- Mobile Dot -->
+                            <div class="md:hidden absolute -left-[35px] top-1.5 w-4 h-4 rounded-full bg-white border-4 border-accent shadow"></div>
+                            
+                            <h3 class="text-xl font-bold font-heading text-navy-main">Site Civil Engineer</h3>
+                            <p class="text-accent font-medium mt-1">Innovo Construction</p>
+                            <p class="text-slate font-medium text-sm mt-1">Al Burouj Compound</p>
+                        </div>
+                        
+                        <!-- Desktop Dot -->
+                        <div class="hidden md:flex absolute left-1/2 -translate-x-1/2 w-4 h-4 rounded-full bg-white border-4 border-accent shadow z-10"></div>
+                        
+                        <div class="md:w-5/12 pl-0 md:pl-8">
+                            <span class="inline-block px-3 py-1 bg-navy-main/5 text-navy-main rounded-md text-sm font-semibold mb-4">06/2024 – Present</span>
+                            <ul class="space-y-2 text-slateDark text-sm">
+                                <li class="flex items-start"><i class="fas fa-check text-accent mt-1 mr-2 text-xs"></i> Structural concrete works supervision</li>
+                                <li class="flex items-start"><i class="fas fa-check text-accent mt-1 mr-2 text-xs"></i> Finishing works monitoring</li>
+                                <li class="flex items-start"><i class="fas fa-check text-accent mt-1 mr-2 text-xs"></i> Preparing RFIs (Requests for Information)</li>
+                                <li class="flex items-start"><i class="fas fa-check text-accent mt-1 mr-2 text-xs"></i> Coordination with consultants (Emaar Misr, Cube, etc.)</li>
+                                <li class="flex items-start"><i class="fas fa-check text-accent mt-1 mr-2 text-xs"></i> Site execution quality control</li>
+                                <li class="flex items-start"><i class="fas fa-check text-accent mt-1 mr-2 text-xs"></i> Progress tracking and reporting</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education & Projects Section -->
+    <section id="education" class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-12">
+                <!-- Education -->
+                <div data-aos="fade-right">
+                    <h2 class="text-2xl font-bold font-heading text-navy-main mb-8 flex items-center border-b pb-4 border-slate-200">
+                        <i class="fas fa-graduation-cap text-accent mr-3"></i> Education
+                    </h2>
+                    <div class="bg-white p-6 rounded-xl border border-slate-100 shadow-sm hover:shadow-md transition-shadow">
+                        <h3 class="text-xl font-bold font-heading text-navy-main">Bachelor of Civil Engineering</h3>
+                        <p class="text-accent font-medium mt-1">Higher Institute of El Shorouk</p>
+                        <div class="mt-4 flex flex-col gap-2 text-sm text-slateDark">
+                            <div class="flex items-center"><i class="far fa-calendar-alt w-5 text-slate"></i> <span>Graduation Year: 2022</span></div>
+                            <div class="flex items-center"><i class="fas fa-star w-5 text-slate"></i> <span>Grade: <strong class="text-navy-main">Very Good</strong></span></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Projects -->
+                <div data-aos="fade-left">
+                    <h2 class="text-2xl font-bold font-heading text-navy-main mb-8 flex items-center border-b pb-4 border-slate-200">
+                        <i class="fas fa-drafting-compass text-accent mr-3"></i> Key Projects
+                    </h2>
+                    <div class="space-y-4">
+                        <div class="bg-white p-6 rounded-xl border border-slate-100 shadow-sm hover:shadow-md transition-shadow">
+                            <h3 class="text-lg font-bold font-heading text-navy-main">Graduation Project: Foundations Design</h3>
+                            <p class="text-sm text-slate mt-2 flex items-center">
+                                <span class="px-2 py-1 bg-green-100 text-green-700 rounded text-xs font-bold mr-2">Excellent Grade</span>
+                                Comprehensive design and analysis
+                            </p>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl border border-slate-100 shadow-sm hover:shadow-md transition-shadow">
+                            <h3 class="text-lg font-bold font-heading text-navy-main">Residential Villa Design</h3>
+                            <p class="text-sm text-slate mt-2"><i class="fas fa-map-marker-alt text-slate mr-1 w-5"></i> Rehab City</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 bg-navy-main text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl font-bold font-heading text-white mb-4 relative inline-block">
+                    Skills & Expertise
+                    <span class="absolute bottom-0 left-1/2 -translate-x-1/2 w-1/2 h-1 bg-accent rounded"></span>
+                </h2>
+            </div>
+            
+            <div class="grid lg:grid-cols-2 gap-16">
+                <!-- Technical Skills -->
+                <div data-aos="fade-up">
+                    <h3 class="text-xl font-semibold mb-8 flex items-center text-slate-300">
+                        <i class="fas fa-laptop-code text-accent mr-3"></i> Technical Skills
+                    </h3>
+                    <div class="space-y-5">
+                        <!-- Skill item -->
+                        <div>
+                            <div class="flex justify-between mb-1 text-sm font-medium"><span>AutoCAD / SAP2000 / ETABS</span><span class="text-accent">95%</span></div>
+                            <div class="w-full bg-navyLight rounded-full h-2">
+                                <div class="bg-accent h-2 rounded-full progress-bar" style="width: 95%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-1 text-sm font-medium"><span>SAFE / Plaxis / GGU</span><span class="text-accent">90%</span></div>
+                            <div class="w-full bg-navyLight rounded-full h-2">
+                                <div class="bg-accent h-2 rounded-full progress-bar" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-1 text-sm font-medium"><span>Primavera P6</span><span class="text-accent">85%</span></div>
+                            <div class="w-full bg-navyLight rounded-full h-2">
+                                <div class="bg-accent h-2 rounded-full progress-bar" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-1 text-sm font-medium"><span>ACC Software</span><span class="text-accent">80%</span></div>
+                            <div class="w-full bg-navyLight rounded-full h-2">
+                                <div class="bg-accent h-2 rounded-full progress-bar" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-1 text-sm font-medium"><span>MS Office / ICDL</span><span class="text-accent">90%</span></div>
+                            <div class="w-full bg-navyLight rounded-full h-2">
+                                <div class="bg-accent h-2 rounded-full progress-bar" style="width: 90%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Soft Skills & Languages -->
+                <div class="flex flex-col gap-10" data-aos="fade-up" data-aos-delay="100">
+                    <div>
+                        <h3 class="text-xl font-semibold mb-6 flex items-center text-slate-300">
+                            <i class="fas fa-users-cog text-accent mr-3"></i> Soft Skills
+                        </h3>
+                        <div class="flex flex-wrap gap-3">
+                            <span class="px-4 py-2 bg-navyLight border border-slateDark/50 rounded-lg text-sm font-medium text-slate-200">Problem Solving</span>
+                            <span class="px-4 py-2 bg-navyLight border border-slateDark/50 rounded-lg text-sm font-medium text-slate-200">Detail Oriented</span>
+                            <span class="px-4 py-2 bg-navyLight border border-slateDark/50 rounded-lg text-sm font-medium text-slate-200">Work Under Pressure</span>
+                            <span class="px-4 py-2 bg-navyLight border border-slateDark/50 rounded-lg text-sm font-medium text-slate-200">Flexibility</span>
+                            <span class="px-4 py-2 bg-navyLight border border-slateDark/50 rounded-lg text-sm font-medium text-slate-200">Team Collaboration</span>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h3 class="text-xl font-semibold mb-6 flex items-center text-slate-300">
+                            <i class="fas fa-globe text-accent mr-3"></i> Languages
+                        </h3>
+                        <div class="space-y-5">
+                            <div>
+                                <div class="flex justify-between mb-1 text-sm font-medium"><span>Arabic (Native)</span><span class="text-accent">100%</span></div>
+                                <div class="w-full bg-navyLight rounded-full h-2">
+                                    <div class="bg-accent h-2 rounded-full progress-bar" style="width: 100%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between mb-1 text-sm font-medium"><span>English (Very Good)</span><span class="text-accent">85%</span></div>
+                                <div class="w-full bg-navyLight rounded-full h-2">
+                                    <div class="bg-accent h-2 rounded-full progress-bar" style="width: 85%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between mb-1 text-sm font-medium"><span>French (Good)</span><span class="text-accent">60%</span></div>
+                                <div class="w-full bg-navyLight rounded-full h-2">
+                                    <div class="bg-accent h-2 rounded-full progress-bar" style="width: 60%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl font-bold font-heading text-navy-main mb-4 relative inline-block">
+                    Get In Touch
+                    <span class="absolute bottom-0 left-1/2 -translate-x-1/2 w-1/2 h-1 bg-accent rounded"></span>
+                </h2>
+                <p class="text-slateDark mt-4">Feel free to reach out for structural design projects or site management opportunities.</p>
+            </div>
+
+            <div class="grid lg:grid-cols-5 gap-12 max-w-5xl mx-auto">
+                <!-- Contact Info -->
+                <div class="lg:col-span-2 space-y-6" data-aos="fade-right">
+                    <a href="tel:+201227131416" class="flex items-center p-6 bg-slate-50 rounded-xl shadow-sm border border-slate-100 hover:shadow-md transition-shadow group">
+                        <div class="w-12 h-12 bg-accent/10 rounded-full flex items-center justify-center text-accent group-hover:bg-accent group-hover:text-white transition-colors mr-4">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <div>
+                            <p class="text-sm text-slate font-medium">Call Me</p>
+                            <p class="text-navy-main font-bold">+20 122 713 1416</p>
+                        </div>
+                    </a>
+                    
+                    <a href="mailto:geoarsany19@gmail.com" class="flex items-center p-6 bg-slate-50 rounded-xl shadow-sm border border-slate-100 hover:shadow-md transition-shadow group">
+                        <div class="w-12 h-12 bg-accent/10 rounded-full flex items-center justify-center text-accent group-hover:bg-accent group-hover:text-white transition-colors mr-4">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <p class="text-sm text-slate font-medium">Email Me</p>
+                            <p class="text-navy-main font-bold">geoarsany19@gmail.com</p>
+                        </div>
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/george-malwany-b7b233232/" target="_blank" class="flex items-center p-6 bg-slate-50 rounded-xl shadow-sm border border-slate-100 hover:shadow-md transition-shadow group">
+                        <div class="w-12 h-12 bg-[#0077b5]/10 rounded-full flex items-center justify-center text-[#0077b5] group-hover:bg-[#0077b5] group-hover:text-white transition-colors mr-4">
+                            <i class="fab fa-linkedin-in text-xl"></i>
+                        </div>
+                        <div>
+                            <p class="text-sm text-slate font-medium">Connect</p>
+                            <p class="text-navy-main font-bold">LinkedIn Profile</p>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="lg:col-span-3 bg-slate-50 p-8 rounded-2xl shadow-sm border border-slate-100" data-aos="fade-left">
+                    <form class="space-y-6" onsubmit="event.preventDefault(); alert('Message sent successfully!');">
+                        <div>
+                            <label class="block text-sm font-medium text-navy-main mb-2">Name</label>
+                            <input type="text" class="w-full px-4 py-3 rounded-lg bg-white border border-slate-200 focus:border-accent focus:ring-2 focus:ring-accent/20 outline-none transition-all" placeholder="Your Name" required>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-navy-main mb-2">Email</label>
+                            <input type="email" class="w-full px-4 py-3 rounded-lg bg-white border border-slate-200 focus:border-accent focus:ring-2 focus:ring-accent/20 outline-none transition-all" placeholder="Your Email" required>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-navy-main mb-2">Message</label>
+                            <textarea rows="4" class="w-full px-4 py-3 rounded-lg bg-white border border-slate-200 focus:border-accent focus:ring-2 focus:ring-accent/20 outline-none transition-all resize-none" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="w-full py-3 px-6 text-white bg-accent hover:bg-orange-600 rounded-lg font-medium transition-colors shadow-lg shadow-orange-500/30">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-navy-main border-t border-slateDark/30 text-center py-8">
+        <p class="text-slate font-medium text-sm">&copy; 2024 George Malwany. All rights reserved.</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Init AOS animations
+        AOS.init({
+            once: true,
+            offset: 50,
+            duration: 800,
+            easing: 'ease-out-cubic',
+        });
+
+        // Navbar blur on scroll
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 20) {
+                nav.classList.add('shadow-md');
+            } else {
+                nav.classList.remove('shadow-md');
+            }
+        });
+
+        // Mobile Menu Toggle
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+        const icon = btn.querySelector('i');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+            if (menu.classList.contains('hidden')) {
+                icon.classList.remove('fa-times');
+                icon.classList.add('fa-bars');
+            } else {
+                icon.classList.remove('fa-bars');
+                icon.classList.add('fa-times');
+            }
+        });
+
+        // Close mobile menu on link click
+        menu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+                icon.classList.remove('fa-times');
+                icon.classList.add('fa-bars');
+            });
+        });
+    </script>
+</body>
+</html>
